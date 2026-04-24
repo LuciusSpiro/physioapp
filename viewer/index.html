@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Übungs-Viewer</title>
+  <link rel="stylesheet" href="viewer.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🏋️ Übungs-Viewer</h1>
+    <nav class="tabs">
+      <button class="tab active" data-dataset="photos">Fotos <span class="tab-count" id="tab-count-photos">–</span></button>
+      <button class="tab" data-dataset="gifs">GIFs <span class="tab-count" id="tab-count-gifs">–</span></button>
+    </nav>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Suche…" autocomplete="off" />
+      <select id="filter-muscle"><option value="">Alle Muskeln</option></select>
+      <select id="filter-equipment"><option value="">Alle Ausrüstungen</option></select>
+      <select id="filter-lang">
+        <option value="">Alle Sprachen</option>
+        <option value="de">Nur mit DE-Name</option>
+        <option value="de-instr">Mit DE-Anleitung</option>
+      </select>
+      <span id="stats" class="stats"></span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <span id="toc-count">0</span> Übungen
+      </div>
+      <ul id="toc" class="toc"></ul>
+    </aside>
+
+    <section class="detail">
+      <nav class="nav">
+        <button id="prev" class="nav-btn">◀ Zurück</button>
+        <span id="counter" class="counter">– / –</span>
+        <button id="next" class="nav-btn">Weiter ▶</button>
+      </nav>
+
+      <div id="content" class="content">
+        <p class="hint">Lade Daten…</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="viewer.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trainings-App – Druckbögen erstellen</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🏋️ Trainings-Druckbögen</h1>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Suche (z. B. „squat", „biceps")…" autocomplete="off" autofocus />
+      <select id="f-body"><option value="">Alle Körperregionen</option></select>
+      <select id="f-muscle"><option value="">Alle Ziel-Muskeln</option></select>
+      <select id="f-equip"><option value="">Alle Geräte</option></select>
+      <button id="btn-clear" class="btn-ghost" title="Filter zurücksetzen">×</button>
+      <span class="stats"><span id="count-filtered">0</span> / <span id="count-total">0</span></span>
+    </div>
+  </header>
+
+  <main id="grid" class="grid"></main>
+
+  <footer class="selection-bar">
+    <div class="sel-left">
+      <span class="sel-count-wrap"><strong id="sel-count">0</strong> ausgewählt</span>
+      <button id="btn-clear-sel" class="btn-ghost-small" title="Auswahl leeren">Leeren</button>
+    </div>
+    <div id="sel-items" class="sel-items"></div>
+    <button id="btn-print" class="btn-primary" disabled>Drucken vorbereiten</button>
+  </footer>
+
+  <!-- Fortschritts-Overlay beim Frame-Extrahieren -->
+  <div id="extract-overlay" class="overlay" hidden>
+    <div class="overlay-card">
+      <div class="spinner"></div>
+      <p>Bereite Druckbogen vor…</p>
+      <p class="overlay-progress"><span id="extract-progress">0</span> von <span id="extract-total">0</span> Übungen</p>
+    </div>
+  </div>
+
+  <!-- Druck-Bereich: nur im @media print sichtbar -->
+  <section id="print-sheet" class="print-sheet" aria-hidden="true"></section>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

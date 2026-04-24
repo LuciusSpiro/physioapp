@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-04-24T16:13:52.058Z",
+  "photos": {
+    "count": 873,
+    "withGermanName": 11,
+    "withGermanInstructions": 11,
+    "imagesDownloaded": 0,
+    "imagesSkipped": 0,
+    "imagesFailed": 0
+  },
+  "gifs": {
+    "count": 1500,
+    "mediaHost": "static.exercisedb.dev"
+  },
+  "sources": {
+    "freeExerciseDb": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json",
+    "wger": "https://wger.de/api/v2/exerciseinfo/",
+    "exerciseDbOpen": "https://raw.githubusercontent.com/bootstrapping-lab/exercisedb-api/main/src/data/exercises.json"
+  }
+}
